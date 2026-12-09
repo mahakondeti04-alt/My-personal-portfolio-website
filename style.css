@@ -1,0 +1,468 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+main {
+    padding: 20px;
+}
+
+img {
+    width: 150px;
+    height: 180px;
+}
+nav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+nav button {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#about {
+    background-color: #f2f2f2;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#about h2 {
+    color: darkblue;
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+/* Skills Section */
+ol {
+    background-color: white;
+    padding: 20px 20px 20px 45px;
+    border-radius: 10px;
+    line-height: 2;
+    margin: 20px;
+    
+}
+/* Skills section neat box */
+#skills {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Skills heading */
+#skills h1 {
+    text-align: center;
+}
+
+/* Skills list box */
+#skills ol {
+    display: inline-block;
+    text-align: left;
+    background-color: lightblue;
+    padding: 25px 50px;
+    border-radius: 15px;
+    margin: 20px auto;
+}
+
+/* Skills list items */
+#skills li {
+    padding: 8px;
+    font-size: 18px;
+}
+/* All Section Headings */
+h2 {
+    color: darkblue;
+    margin-top: 35px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid lightblue;
+}
+/* Projects Section */
+
+#projects {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Projects Heading */
+
+#projects h1 {
+    color: darkblue;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Projects Table */
+
+#projects table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* Table Heading */
+
+#projects th {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+}
+
+/* Table Data */
+
+#projects td {
+    padding: 15px;
+    border: 1px solid lightblue;
+    text-align: center;
+}
+
+/* Project Box */
+
+#projects tr:hover {
+    background-color: lightblue;
+}
+
+/* Projects Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid lightgray;
+    line-height: 1.6;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f8ff;
+}
+
+/* Contact Section */
+form {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Form Input Boxes */
+input,
+textarea {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Contact Submit Button */
+input[type="submit"] {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+nav button:hover {
+    background-color: royalblue;
+}
+/* Contact Section */
+
+#contact {
+    text-align: center;
+    padding: 30px;
+    background-color: #f2f6ff;
+    margin-top: 30px;
+}
+
+/* Contact Heading */
+
+#contact h1 {
+    color: darkblue;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Contact Paragraph */
+
+#contact p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Contact Form Box */
+
+#contact form {
+    width: 60%;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid lightblue;
+    border-radius: 10px;
+}
+
+/* Input Fields */
+
+#contact input[type="text"],
+#contact input[type="email"] {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid lightblue;
+    border-radius: 5px;
+}
+
+/* Submit Button */
+
+#contact button {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Contact Form Alignment */
+
+#contact form {
+    width: 600px;
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid lightblue;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* Each form row */
+
+#contact form label {
+    display: inline-block;
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+/* Text and Email inputs */
+
+#contact input[type="text"],
+#contact input[type="email"] {
+    width: 350px;
+    max-width: 60%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+/* Gender and Interests */
+
+#contact input[type="radio"],
+#contact input[type="checkbox"] {
+    margin-left: 10px;
+}
+
+/* Bio input */
+
+#contact form input[type="text"]:last-of-type {
+    width: 350px;
+}
+
+/* Submit Button */
+
+#contact button {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 30px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Footer Section */
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+#resume {
+    width: 70%;
+    margin: 40px auto;
+    padding: 35px;
+    text-align: center;
+    background-color: #f0f8ff;
+    border: 2px solid #007bff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#resume h1 {
+    color: #007bff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#resume p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+#resume button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#resume button:hover {
+    background-color: #0056b3;
+}
+#message {
+    color:green;
+    text-align:center;
+    font-weight:bold;
+    margin-top:15px;
+
+}
+/* Each section spacing */
+
+section {
+    min-height: 70vh;
+    padding: 60px 30px;
+    box-sizing: border-box;
+    scroll-margin-top: 20px;
+}
+
+/* About section */
+#about {
+    text-align: center;
+    background-color: #f5f8fc;
+}
+
+/* Skills section */
+#skills {
+    text-align: center;
+    background-color: #ffffff;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+section {
+    min-height: 100vh;
+    padding: 60px 30px;
+    box-sizing: border-box;
+    scroll-margin-top: 0;
+}
+#about {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+/* Common border style for all sections */
+#about,
+#skills,
+#projects,
+#resume,
+#contact {
+    border: 2px solid #b7dff5;
+    border-radius: 15px;
+    margin: 25px;
+    padding: 40px;
+    background-color: #f0faff;
+    box-sizing: border-box;
+}
+/* Sticky Navigation Bar */
+
+nav {
+    position: sticky;
+    top: 0;
+    background-color: #004aad;
+    padding: 15px;
+    z-index: 1000;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b7dff5;
+}
+nav a {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 8px;
+    background-color: #004aad;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #00a6d6;
+    transform: translateY(-3px);
+}
+
+
+

@@ -1,0 +1,111 @@
+<html>
+    <head>
+        <title>DOCUMENT</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+        <h1>WELCOME TO MY PORTFOLIO</h1>
+        <nav>
+        <a href="#about"><button>about</button></a>
+        <a href="#skills"><button>skills</button></a>
+        <a href="#projects"><button>projects</button></a>
+        <a href="resumeee.pdf" target="_blank"><button> view resumee</button></a>
+        <a href="resumeee.pdf" download><button>Download resumeee</button></a>
+        <a href="#contact"><button>contact me</button></a>
+        </nav>
+        </header>
+        <main>
+            <img src="../images/me2.jpeg" alt="My photo" class="profile-photo">
+            <section id="about">
+            <h2>SWARNANDHRA ENGINEERING COLLEGE AND TECHNOLOGY</h2>
+        <p>I am a passionate web developer with a focus on front-end technologies</p>
+        <p>I have completed my post graduation</p>
+        <p>I have learn web technologies</p>
+        </section>
+        
+        
+            <section id="skills">
+            <h1>MY SKILLS</h1>
+        <ol>
+            <li>PYTHON</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JAVA SCRIPT BASICS</li>
+        </ol>
+        </section>
+            <section id="projects">
+            <h1>MY PROJECTS</h1>
+            <table border="1">
+                <tr>
+                    <th>Project</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Portfolio website</td>
+                    <td>I have created a personal portfolio website using HTML,CSS and JS</td>
+                </tr>
+                <tr>
+                    <td>Thyroid nodule detection</td>
+                    <td>I have worked on a project to detect thyroid nodules using deep reinforcement learning.</td>
+                </tr>
+            </table>
+            </section>
+            <section id="resume">
+                <h1>MY RESUMEEE</h1>
+                <p>Click below to view or download my resume.</p>
+
+            </section>
+            <section id="contact">
+            <h1>CONTACT ME</h1>
+        <p>Welcome to my portfolio! I am passionate about learning new technologies and building creative projects.Feel free to explore my work and contact me for opportunities.</p>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" required>
+            <br>
+            <b>Choose your gender:</b>
+            <input type="radio" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" value="female">
+            <label for="female">Female</label>
+            <br>
+            <b>Select your interests:</b>
+            <input type="Checkbox" id="coding" value="coding">
+            <label for="coding">Coding</label>
+            <input type="Checkbox" id="reading" value="reading">
+            <label for="reading">Reading</label>
+            <br>
+            <label for="bio">Bio(up to 200 characters):</label>
+            <input type="text" maxlength="200" required>
+            <br>
+            <button type="button" onclick="showMessage()">Submit:</button>
+            <p id="message"></p>
+
+        </form>
+        </section>
+
+        </main>
+
+<footer>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
+<script>
+function showMessage() {
+
+    let name = document.querySelector('input[type="text"]').value;
+    let email = document.querySelector('input[type="email"]').value;
+
+    if (name === "" || email === "") {
+        alert("Please fill in all required fields!");
+        return;
+    }
+
+    document.getElementById("message").innerText =
+        "Thank you! Your form has been submitted.";
+}
+</script>
+    </body>
+</html>
